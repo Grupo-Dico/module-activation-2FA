@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="Magento\TwoFactorAuth\Observer\ControllerActionPredispatch">
+        <plugin name="gdmexico_twofactor_toggle_predispatch"
+                type="GDMexico\TwoFactorToggle\Plugin\SkipTwoFactorWhenDisabled"/>
+    </type>
+    <type name="Magento\TwoFactorAuth\Model\Tfa">
+        <plugin name="gdmexico_twofactor_toggle_is_enabled"
+                type="GDMexico\TwoFactorToggle\Plugin\TfaIsEnabled"/>
+    </type>
+</config>
