@@ -1,0 +1,12 @@
+/*
+ * The admin login layout centers .page-wrapper with a flex row on <body>.
+ * On 2FA screens the user is already logged in, so admin-wide blocks
+ * (toolbars, notifications) are also rendered as body children and push
+ * the box to the left. Take them out of the flex flow so the box stays centered.
+ */
+.page-layout-admin-login {
+    justify-content: center;
+}
+.page-layout-admin-login > :not(.page-wrapper) {
+    position: absolute;
+}

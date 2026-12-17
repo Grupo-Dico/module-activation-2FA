@@ -3,7 +3,7 @@
 Magento 2 module (`GDMexico_TwoFactorToggle`) that adds a switch to enable or disable admin Two-Factor Authentication
 from **Stores > Configuration > GDMexico > Two-Factor Authentication**.
 
-Default is **Yes** (Magento's 2FA behaves as usual). Set to **No** to skip the 2FA step for all admin users.
+Default is **No** (2FA skipped for all admin users). Set to **Yes** to use Magento's 2FA as usual; the admin who saves the change keeps the current session.
 
 ## Requirements
 - Magento 2.4.x with `Magento_TwoFactorAuth` enabled.
